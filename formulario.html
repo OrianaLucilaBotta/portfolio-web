@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="estilos.css"/>
+</head>
+<body>
+  <div id="#main">
+
+    <header>
+
+        <div class="banner"></div>
+
+        
+
+<nav>
+
+<ul>
+    <li> <a href="index.html"> Página principal</a></li>
+    <li> <a href="discografia.html"> Discografia</a></li>
+    <li> <a href="formulario.html"> Comprar entradas </a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<main>
+
+    <div class="proximasfechas">
+        <h1>Próximas fechas</h1>
+    </div>
+
+
+        <h2>¡Tini en el estadio de Vélez Sarsfield en Buenos Aires, Argentina!</h2>
+    
+
+    <div class="introduccion3">
+        <p>Tini hará un "mini-tour" en Buenos Aires visitando el estadio Vélez en las fechas
+            del 7, 8 y 9 de Julio de 2023.
+            Podrás adquirir las entradas al final de esta página.
+            La compra de la misma puede ser con tarjeta de débito o crédito.¡Rápido que queda poco tiempo y se agotan!</p>
+    </div>
+
+    <div class="estadio">
+        <img src="imagenes/entradas.jpg" alt="zonas del estadio de velez con los respectios precios."/>
+    </div>
+
+    <form action="formulario.html" method="post"
+    enctype="application/x-www-form-urlencoded">
+    <fieldset>
+        <select name="zonadelestadio" required>
+            <option value="" selected disabled>Seleccionar zona</option> 
+            <option value="vip">Campo VIP</option> 
+            <option value="pref">Campo preferencial</option> 
+            <option value="platea">Platea</option> 
+            <option value="Pl alta">Platea alta sin numerar</option>
+            <option value="Campo">Campo Gral c/acceso a tribuna</option> 
+           </select> 
+           <div class="serviciosextra">
+            <span>Servicios extra</span>
+            </div>
+         <div class="servicios">
+            <label for="m&g">Meet&Greet (no incluye firma de discos)</label> 
+        <input id="m&g" type="checkbox" name="m&g"
+        value="Meet&Greet"> <br>
+        <label for="comida">Servicio de catering</label> 
+        <input id="comida" type="checkbox" name="catering"
+        value="Servicio de catering"> <br>
+        <label for="firma">Firma de discos</label> 
+        <input id="firma" type="checkbox" name="discos"
+        value="Firma de discos">
+        </div>
+        <input type="date" name="fecha" required>
+        <div class="datospersonales">
+        <span>Datos Personales</span>
+        </div>
+        <div class="datos">
+        <span>Nombre</span> 
+        <input type="text" name="nombre" required> 
+        <span>Apellido</span> 
+        <input type="text" name="apellido" required> 
+        <span>DNI</span>
+        <input type="text" name="dni" required>
+        </div>
+        <div class="tipodetarjeta"><span>Tipo de tarjeta:</span></div>
+<div class="tarjetas">
+    <label>Débito 
+ <input name="tarjeta" type="radio" value="débito" required> 
+</label> 
+<label>Crédito 
+ <input name="tarjeta" value="crédito" type="radio" required> 
+</label> 
+</div>
+<div class="num">
+    Número de tarjeta:
+    </div>
+    <div class="password">
+    <input type="password" required> 
+    </div>
+    <div class="email"><span>Inserte un correo electrónico para confirmar la compra</span></div> 
+    <div class="correo">
+        <input type="email" name="email" required>
+    </div>
+       </fieldset> 
+       <input type="submit" value="enviar">
+    </form>
+
+</main>
+
+<footer>
+  <ul>
+    <li>Oriana Botta</li>
+    <li>Kiara Camacho</li>
+    <li>Maquetado y Desarrollo Web</li>
+    <li>Docente: Mabel Garcia</li>
+    <li>Tp primer cuatrimestre</li>
+    <li>Escuela Da Vinci</li>
+    <li>23/6/2023</li>
+</ul>
+
+</footer>
+</div>
+</body>
+</html>

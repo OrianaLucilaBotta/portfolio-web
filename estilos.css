@@ -1,0 +1,418 @@
+#main {
+  min-width: 1024px;
+  max-width: 1366px;
+  margin: 0 auto;
+}
+
+
+body {
+  background-image: url("imagenes/29f4ec8ca7f5bdb4ac28ed43ac876a13.jpg");
+  background-size: cover; 
+  background-position: center; 
+}
+
+
+
+
+ .banner {
+  background-image: url(imagenes/bannner.jpg); 
+  background-size: cover; 
+  background-position: center; 
+  height: 200px; 
+}
+
+nav ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: inline-block; 
+}
+
+nav a {
+  display: block; 
+  padding: 20px;
+  text-decoration: none;
+}
+
+nav ul{
+  background:#d4a6b0; 
+  max-width: 100%;
+  max-height: 100%;
+  text-align: center;
+  font-family:Arial, Helvetica, sans-serif
+  
+}
+
+nav li:not(:last-child) {
+  border-right: 3px solid #000; 
+  padding-right: 10px; 
+}
+
+
+
+
+
+
+.titulomartina{
+  background:#db91a0;
+  height: 100px;
+  width: 100%;
+  text-align: center;
+  line-height: 100px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 35px;
+}
+
+
+.imagentini{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.introduccion{
+  background:#d4a6b0;
+
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+.poplatino{
+  background-color: #fecfd9;
+  font-size: 20px;
+  text-align: center;
+}
+
+
+
+.titulodiscografia{
+  background:#db91a0;
+  height: 100px;
+  width: 100%;
+  text-align: center;
+  line-height: 100px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 35px;
+}
+
+.introducion2{
+  background:#d4a6b0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+h3{
+  background:#fecfd9;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  line-height: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+
+
+
+
+.albumtini{
+  background:#d4a6b0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+
+
+.titulotini{
+  background:#fecfd9;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  line-height: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+
+.portada1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.link1{
+  text-align: center; 
+
+}
+
+.canciones1{
+  list-style-position: inside;
+  padding-left: 0;
+  text-align: center; 
+  background-color: #6a4950;
+  color: white;
+}
+
+
+
+.tituloquierovolver{
+  background:#fecfd9;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  line-height: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+
+
+
+.portada2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.link2{
+  text-align: center; 
+
+}
+.canciones2{
+  list-style-position: inside;
+  padding-left: 0;
+  text-align: center; 
+  background-color: #6a4950;
+  color: white;
+}
+
+
+.titulottt{
+  background:#fecfd9;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  line-height: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+
+
+
+.portada3{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.link3{
+  text-align: center; 
+
+}
+
+.canciones3{
+  list-style-position: inside;
+  padding-left: 0;
+  text-align: center; 
+  background-color: #6a4950;
+  color: white;
+}
+
+.titulocupido{
+  background:#fecfd9;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  line-height: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+
+
+.portada4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.link4{
+  text-align: center; 
+
+}
+
+.canciones4{
+  list-style-position: inside;
+  padding-left: 0;
+  text-align: center; 
+  background-color: #6a4950;
+  color: white;
+}
+
+.albumquierovolver{
+  background:#d4a6b0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+.albumttt{
+  background:#d4a6b0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+.albumcupido{
+  background:#d4a6b0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+
+
+.proximasfechas{
+  background:#fecfd9;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  line-height: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+
+h2{
+  background:#d4a6b0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  text-align: center;
+}
+
+.introduccion3 {
+  background:#d4a6b0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+
+.estadio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.servicios {
+  text-align: center;
+}
+
+form {
+  margin: auto;
+  text-align: center;
+  font-size: 15px;
+  background-color: #db91a0da;
+}
+
+fieldset{ 
+  border:#ffc0cbd5
+ }
+
+ label {
+  background: #ffc0cbd0; 
+  text-align:center;
+ }
+
+input {
+  background: #f5f5f5; 
+  text-align:center;
+}
+
+.datospersonales {
+font-size: 20px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+border: solid 4px #fd77aa
+}
+
+select {
+border: solid 4px #fd77aa;
+  background: #ffc0cbd0; 
+  text-align:center;
+}
+
+.datos {
+font-size: 15px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+}
+
+.tipodetarjeta {
+font-size: 20px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+text-align: center;
+border: solid 4px #fd77aa
+}
+
+.tarjetas {
+font-size: 15px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+}
+
+.num {
+font-size: 20px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+text-align: center;
+border: solid 4px #fd77aa
+}
+
+.password {
+font-size: 15px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+}
+
+.email{
+font-size: 20px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+text-align: center;
+border: solid 4px #fd77aa
+}
+
+.correo{
+font-size: 15px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+}
+
+.serviciosextra{
+font-size: 20px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+text-align: center;
+border: solid 4px #fd77aa
+}
+
+.servicios{
+font-size: 15px;
+border: solid 4px #db91a0da;
+background-color: #ffc0cbd0;
+}
+
+ul{
+  list-style: none;
+
+}
+
+
+footer{
+  background:black;
+  color: white;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 15px;
+}
+
+.redessociales{
+  font-size: 15px;
+  text-align: center;
+}
